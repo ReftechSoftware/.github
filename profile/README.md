@@ -10,7 +10,7 @@ We make [ValidEmail](https://validemail.net), an email verification service. It 
 | Python | `pip install validemail-client` | [validemail-python](https://github.com/ReftechSoftware/validemail-python) | [Python](https://validemail.net/Docs/api-python) |
 | PHP | `composer require validemail/client` | [validemail-php](https://github.com/ReftechSoftware/validemail-php) | [PHP](https://validemail.net/Docs/api-php) |
 | n8n | `n8n-nodes-validemail` | [n8n-nodes-validemail](https://github.com/ReftechSoftware/n8n-nodes-validemail) | [Integrations](https://validemail.net/Home/Integrations#n8n) |
-| AI assistants (MCP) | `npx -y @validemail/mcp` | [validemail-mcp](https://github.com/ReftechSoftware/validemail-mcp) | [Setup](https://github.com/ReftechSoftware/validemail-mcp#set-up) |
+| AI assistants (MCP) | `npx -y @validemail/mcp` | [validemail-mcp](https://github.com/ReftechSoftware/validemail-mcp) | [Setup](https://validemail.net/integrations/mcp) |
 
 The Python and PHP packages also check whole lists, up to 40,000 addresses at a time.
 
