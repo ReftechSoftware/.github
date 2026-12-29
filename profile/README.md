@@ -9,7 +9,7 @@ We make [ValidEmail](https://validemail.net), an email verification service. It 
 | Node.js | `npm install @validemail/client` | [validemail-node](https://github.com/ReftechSoftware/validemail-node) | [JavaScript](https://validemail.net/Docs/api-javascript) |
 | Python | `pip install validemail-client` | [validemail-python](https://github.com/ReftechSoftware/validemail-python) | [Python](https://validemail.net/Docs/api-python) |
 | PHP | `composer require validemail/client` | [validemail-php](https://github.com/ReftechSoftware/validemail-php) | [PHP](https://validemail.net/Docs/api-php) |
-| Ruby | `bundle add validemail-client` | [validemail-ruby](https://github.com/ReftechSoftware/validemail-ruby) | [README](https://github.com/ReftechSoftware/validemail-ruby#readme) |
+| Ruby | `bundle add validemail-client` | [validemail-ruby](https://github.com/ReftechSoftware/validemail-ruby) | [Ruby](https://validemail.net/Docs/api-ruby) |
 | n8n | `n8n-nodes-validemail` | [n8n-nodes-validemail](https://github.com/ReftechSoftware/n8n-nodes-validemail) | [Integrations](https://validemail.net/Home/Integrations#n8n) |
 | AI assistants (MCP) | `npx -y @validemail/mcp` | [validemail-mcp](https://github.com/ReftechSoftware/validemail-mcp) | [Setup](https://validemail.net/integrations/mcp) |
 
