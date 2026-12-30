@@ -7,6 +7,7 @@ We make [ValidEmail](https://validemail.net), an email verification service. It 
 | For | Install | Code | Guide |
 |---|---|---|---|
 | Node.js | `npm install @validemail/client` | [validemail-node](https://github.com/ReftechSoftware/validemail-node) | [JavaScript](https://validemail.net/Docs/api-javascript) |
+| Deno, TypeScript | `deno add jsr:@validemail/client` | [validemail-node/jsr](https://github.com/ReftechSoftware/validemail-node/tree/main/jsr) | [JSR page](https://jsr.io/@validemail/client) |
 | Python | `pip install validemail-client` | [validemail-python](https://github.com/ReftechSoftware/validemail-python) | [Python](https://validemail.net/Docs/api-python) |
 | PHP | `composer require validemail/client` | [validemail-php](https://github.com/ReftechSoftware/validemail-php) | [PHP](https://validemail.net/Docs/api-php) |
 | Ruby | `bundle add validemail-client` | [validemail-ruby](https://github.com/ReftechSoftware/validemail-ruby) | [Ruby](https://validemail.net/Docs/api-ruby) |
